@@ -23,14 +23,6 @@ Technologies I've been studying and using in my projects ⬇️
 - 🗄️ **Databases:** SQL (basic/intermediate) with PostgreSQL
 - ☕ **Java:** Object-Oriented Programming (OOP)
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-</p>
-
 ### 📂 College Projects
 | Project | Description | Technologies |
 |---|---|---|
@@ -40,8 +32,3 @@ Technologies I've been studying and using in my projects ⬇️
 | [🗄️ Databases](https://github.com/leticiapgilioti/banco-de-dados-postgresql) | Data modeling and SQL exercises | PostgreSQL |
 | [☕ Java Exercises](https://github.com/leticiapgilioti/exercicios-java) | Geometry classes and a tic-tac-toe game against the computer | Java |
 
-### 📊 GitHub Stats
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=leticiapgilioti&show_icons=true&theme=default" alt="Letícia's GitHub stats">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=leticiapgilioti&layout=compact" alt="Top languages">
-</p>
